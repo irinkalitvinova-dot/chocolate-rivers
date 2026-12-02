@@ -409,9 +409,10 @@
 <section class="quiz" id="quiz" aria-labelledby="quiz-title">
 <style>
   .quiz{min-height:100svh;display:flex;align-items:center;padding:72px 0;background:var(--glaze);color:var(--bitter)}
-  .qz{width:100%;max-width:1080px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
+  .qz{width:100%;max-width:1080px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:minmax(0,6fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
   .qz-side{text-align:center}
-  .qz-side h2{color:var(--plum);font-size:clamp(36px,5vw,60px);margin-bottom:10px}
+  #quiz .qz-side h2.hot{font-size:clamp(44px,6.2vw,72px);margin-bottom:18px;filter:drop-shadow(1px 0 0 #8A2D55) drop-shadow(0 -1px 0 #fff) drop-shadow(1px 2px 0 #fff) drop-shadow(2px 4px 0 #E58BB0) drop-shadow(3px 6px 0 #5A2E3A) drop-shadow(0 12px 14px rgba(90,46,58,.35))}
+  #quiz .qz-side h2.hot span{background:linear-gradient(180deg,#F26A96 0%,#C2305C 45%,#8A2D55 75%,#5A2E3A 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
   .qz-side p{margin:0 auto;max-width:28ch}
   .qz-bird{width:min(390px,78vw);margin:24px auto 0;border-radius:200px 200px 32px 32px;overflow:hidden;border:6px solid #fff;box-shadow:0 22px 36px -18px rgba(74,42,30,.55)}
   .qz-bird img{display:block;width:100%;height:auto;transform-origin:50% 85%}
@@ -439,7 +440,7 @@
 </style>
 <div class="qz">
   <div class="qz-side">
-    <h2 id="quiz-title">Какой вы шоколад?</h2>
+    <h2 id="quiz-title" class="hot"><span>Какой вы шоколад?</span></h2>
     <p>Ответьте на три вопроса, а наш попугай вытянет вам билетик.</p>
     <div class="qz-bird"><img src="assets/parrot.webp" alt="Яркий попугай на медной шкатулке держит в клюве билетик" width="900" height="958" loading="lazy"></div>
   </div>
